@@ -1,6 +1,8 @@
 {
-    "VersionConfig": 10,
+    "VersionConfig": 11,
     "Placa": "MC001",
     "IdP": "8ad9602c06c968bd8728aac0075b555b",
-    "Reinicio": 1
+    "Reinicio": 0,
+    "Ip": "https://dev.vibrancy.com.co/api/telemetry",
+    "Puerto": 443
 }
